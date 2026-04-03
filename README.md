@@ -14,6 +14,51 @@ Each algorithm runs at its **natural pace** — Quick Sort finishes dramatically
 
 ---
 
+## Algorithm Analysis
+
+This assignment visualizes two fundamental sorting algorithms with contrasting characteristics:
+
+### Bubble Sort
+- **Time Complexity:** O(n²) best, average, and worst case
+- **Space Complexity:** O(1) — in-place, no extra memory
+- **Stable:** Yes — maintains relative order of equal elements
+- **Adaptive:** Somewhat — can detect sorted sequences and terminate early
+- **Characteristics:** Simple implementation, intuitive behavior, poor performance on large datasets
+- **Use Cases:** Educational purposes, small datasets, nearly-sorted data, embedded systems with memory constraints
+- **Visual Pattern:** Slow rightward "bubble" of largest unsorted element toward the end each pass; very early detection of sorted elements at tail
+
+### Quick Sort  
+- **Time Complexity:** O(n log n) average, O(n²) worst case (rare with good pivot selection)
+- **Space Complexity:** O(log n) average — recursive call stack depth  
+- **Stable:** No (standard implementation) — relative order may not be preserved
+- **Adaptive:** No — performance does not improve on nearly-sorted data
+- **Characteristics:** Efficient divide-and-conquer, practical for large datasets, highly optimized in production code
+- **Use Cases:** General-purpose sorting, production systems, large datasets, embedded in most standard libraries
+- **Visual Pattern:** Rapid partitioning into disjoint regions; dramatically faster convergence; logarithmic depth of recursion visible as parallel sorting of independent regions
+
+### Complexity Comparison
+
+| Metric | Bubble Sort | Quick Sort |
+|--------|------------|-----------|
+| Best Case | O(n) | O(n log n) |
+| Average Case | O(n²) | O(n log n) |
+| Worst Case | O(n²) | O(n²) |
+| Space | O(1) | O(log n) |
+| Stable | ✓ Yes | ✗ No |
+| In-Place | ✓ Yes | ✓ Yes |
+| Cache Friendly | ✗ Poor | ✓ Good |
+
+### Assignment Learning Objectives
+
+This visualizer demonstrates:
+- **Algorithmic Efficiency:** How algorithm choice dramatically impacts execution time at scale (80 elements; imagine 1 million)
+- **Big-O Analysis in Practice:** Theoretical O(n²) vs O(n log n) made empirically visible—not just a formula
+- **Comparison-Based Sorting:** Both algorithms rely only on element comparisons; no assumptions about data values
+- **Divide-and-Conquer vs Brute-Force:** QSort's recursive partitioning vs Bubble Sort's iterative comparison model
+- **Trade-offs:** Bubble Sort is simpler and uses no extra stack; Quick Sort needs recursion but is exponentially faster
+
+---
+
 ## Demo
 
 Watch the visualizer in action: [Bubble Sort vs Quick Sort (Loom)](https://www.loom.com/share/6ce238a0a339449abdda826edb37e3d2)
