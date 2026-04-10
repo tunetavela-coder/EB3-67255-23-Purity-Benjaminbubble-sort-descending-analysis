@@ -2,6 +2,7 @@
 
 Purity Benjamin
 EB3/67255/23
+
 A real-time side-by-side visualizer comparing **Bubble Sort** and **Quick Sort**, built with OpenGL 2.1, GLFW, and GLEW in C++11.
 
 Each algorithm runs at its **natural pace** — Quick Sort finishes dramatically faster, making the O(n log n) vs O(n²) difference immediately visible.
